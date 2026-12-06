@@ -438,6 +438,9 @@
     els.host.querySelector('#arenaStageView').hidden = view !== 'stage';
     els.host.querySelector('#arenaResultsView').hidden = view !== 'results';
     if(view === 'lobby') render();
+    // A new view starts at its top: on phones the button that switched views sits far down the old one.
+    var top = els.host.getBoundingClientRect().top;
+    if(top < 0) window.scrollBy(0, top);
   }
 
   function ensureBuilt(){

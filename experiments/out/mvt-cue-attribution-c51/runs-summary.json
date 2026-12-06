@@ -1,0 +1,2402 @@
+{
+ "s1000-g0.6-clamp.json": {
+  "meta": {
+   "seed": 1000,
+   "to": 0.6,
+   "set": {
+    "pullClamp": 0.5
+   },
+   "evolve": 1800,
+   "window": 180,
+   "every": 2,
+   "switchFp": "dd9751a6",
+   "inputs": [
+    "threat ↺",
+    "threat ↑",
+    "threat near",
+    "food ↺",
+    "food ↑",
+    "food pull",
+    "food here",
+    "kin ↺",
+    "kin ↑",
+    "kin near",
+    "crowding",
+    "energy",
+    "age",
+    "can breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "NH": 8,
+   "NO": 6,
+   "outputs": [
+    "turn",
+    "throttle",
+    "head down",
+    "breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "meanFoliage": 0.3095,
+   "manifest": {
+    "format": "vivarium-run",
+    "version": 1,
+    "code": "js/vivarium.js?v=46",
+    "seed": 1000,
+    "world": "brains",
+    "t": 2040,
+    "toggles": {
+     "river": false,
+     "sexual": false,
+     "traitCosts": true,
+     "predators": false,
+     "alarm": false
+    },
+    "params": {
+     "headDownSense": 0.4,
+     "scanIntake": 0,
+     "births": true,
+     "foodSense": 1,
+     "pullClamp": 0.5,
+     "hybridPenalty": 0,
+     "riverOffAt": 0,
+     "alarmRate": 0,
+     "ethoFrom": 0,
+     "capScale": 1.6,
+     "mutationRate": 0,
+     "growth": 0.6,
+     "satiety": 0.65,
+     "arrivalGroup": 4
+    },
+    "hunt": {
+     "lungeCost": 10,
+     "missRest": 15
+    }
+   }
+  },
+  "patches": {
+   "agouti": {
+    "quit": 605,
+    "gud": 0.1292,
+    "onFood": 0.2744
+   },
+   "howler": {
+    "quit": 432,
+    "gud": 0.1342,
+    "onFood": 0.2384
+   },
+   "capybara": {
+    "quit": 517,
+    "gud": 0.2472,
+    "onFood": 0.6654
+   },
+   "tapir": {
+    "quit": 70,
+    "gud": 0.2387,
+    "onFood": 0.7571
+   }
+  },
+  "samples": 24906,
+  "animals": 1788
+ },
+ "s1000-g0.6.json": {
+  "meta": {
+   "seed": 1000,
+   "to": 0.6,
+   "set": {},
+   "evolve": 1800,
+   "window": 180,
+   "every": 2,
+   "switchFp": "dd9751a6",
+   "inputs": [
+    "threat ↺",
+    "threat ↑",
+    "threat near",
+    "food ↺",
+    "food ↑",
+    "food pull",
+    "food here",
+    "kin ↺",
+    "kin ↑",
+    "kin near",
+    "crowding",
+    "energy",
+    "age",
+    "can breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "NH": 8,
+   "NO": 6,
+   "outputs": [
+    "turn",
+    "throttle",
+    "head down",
+    "breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "meanFoliage": 0.3087,
+   "manifest": {
+    "format": "vivarium-run",
+    "version": 1,
+    "code": "js/vivarium.js?v=46",
+    "seed": 1000,
+    "world": "brains",
+    "t": 2040,
+    "toggles": {
+     "river": false,
+     "sexual": false,
+     "traitCosts": true,
+     "predators": false,
+     "alarm": false
+    },
+    "params": {
+     "headDownSense": 0.4,
+     "scanIntake": 0,
+     "births": true,
+     "foodSense": 1,
+     "pullClamp": -1,
+     "hybridPenalty": 0,
+     "riverOffAt": 0,
+     "alarmRate": 0,
+     "ethoFrom": 0,
+     "capScale": 1.6,
+     "mutationRate": 0,
+     "growth": 0.6,
+     "satiety": 0.65,
+     "arrivalGroup": 4
+    },
+    "hunt": {
+     "lungeCost": 10,
+     "missRest": 15
+    }
+   }
+  },
+  "patches": {
+   "agouti": {
+    "quit": 649,
+    "gud": 0.1326,
+    "onFood": 0.2542
+   },
+   "howler": {
+    "quit": 557,
+    "gud": 0.1287,
+    "onFood": 0.1903
+   },
+   "capybara": {
+    "quit": 559,
+    "gud": 0.2209,
+    "onFood": 0.6386
+   },
+   "tapir": {
+    "quit": 70,
+    "gud": 0.2358,
+    "onFood": 0.6714
+   }
+  },
+  "samples": 24862,
+  "animals": 1820
+ },
+ "s1000-g1.6-clamp.json": {
+  "meta": {
+   "seed": 1000,
+   "to": 1.6,
+   "set": {
+    "pullClamp": 0.5
+   },
+   "evolve": 1800,
+   "window": 180,
+   "every": 2,
+   "switchFp": "dd9751a6",
+   "inputs": [
+    "threat ↺",
+    "threat ↑",
+    "threat near",
+    "food ↺",
+    "food ↑",
+    "food pull",
+    "food here",
+    "kin ↺",
+    "kin ↑",
+    "kin near",
+    "crowding",
+    "energy",
+    "age",
+    "can breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "NH": 8,
+   "NO": 6,
+   "outputs": [
+    "turn",
+    "throttle",
+    "head down",
+    "breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "meanFoliage": 0.5508,
+   "manifest": {
+    "format": "vivarium-run",
+    "version": 1,
+    "code": "js/vivarium.js?v=46",
+    "seed": 1000,
+    "world": "brains",
+    "t": 2040,
+    "toggles": {
+     "river": false,
+     "sexual": false,
+     "traitCosts": true,
+     "predators": false,
+     "alarm": false
+    },
+    "params": {
+     "headDownSense": 0.4,
+     "scanIntake": 0,
+     "births": true,
+     "foodSense": 1,
+     "pullClamp": 0.5,
+     "hybridPenalty": 0,
+     "riverOffAt": 0,
+     "alarmRate": 0,
+     "ethoFrom": 0,
+     "capScale": 1.6,
+     "mutationRate": 0,
+     "growth": 1.6,
+     "satiety": 0.65,
+     "arrivalGroup": 4
+    },
+    "hunt": {
+     "lungeCost": 10,
+     "missRest": 15
+    }
+   }
+  },
+  "patches": {
+   "agouti": {
+    "quit": 251,
+    "gud": 0.187,
+    "onFood": 0.5857
+   },
+   "howler": {
+    "quit": 147,
+    "gud": 0.1732,
+    "onFood": 0.4218
+   },
+   "capybara": {
+    "quit": 101,
+    "gud": 0.3527,
+    "onFood": 0.6634
+   },
+   "tapir": {
+    "quit": 42,
+    "gud": 0.437,
+    "onFood": 0.9286
+   }
+  },
+  "samples": 42503,
+  "animals": 2050
+ },
+ "s1000-g1.6.json": {
+  "meta": {
+   "seed": 1000,
+   "to": 1.6,
+   "set": {},
+   "evolve": 1800,
+   "window": 180,
+   "every": 2,
+   "switchFp": "dd9751a6",
+   "inputs": [
+    "threat ↺",
+    "threat ↑",
+    "threat near",
+    "food ↺",
+    "food ↑",
+    "food pull",
+    "food here",
+    "kin ↺",
+    "kin ↑",
+    "kin near",
+    "crowding",
+    "energy",
+    "age",
+    "can breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "NH": 8,
+   "NO": 6,
+   "outputs": [
+    "turn",
+    "throttle",
+    "head down",
+    "breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "meanFoliage": 0.5407,
+   "manifest": {
+    "format": "vivarium-run",
+    "version": 1,
+    "code": "js/vivarium.js?v=46",
+    "seed": 1000,
+    "world": "brains",
+    "t": 2040,
+    "toggles": {
+     "river": false,
+     "sexual": false,
+     "traitCosts": true,
+     "predators": false,
+     "alarm": false
+    },
+    "params": {
+     "headDownSense": 0.4,
+     "scanIntake": 0,
+     "births": true,
+     "foodSense": 1,
+     "pullClamp": -1,
+     "hybridPenalty": 0,
+     "riverOffAt": 0,
+     "alarmRate": 0,
+     "ethoFrom": 0,
+     "capScale": 1.6,
+     "mutationRate": 0,
+     "growth": 1.6,
+     "satiety": 0.65,
+     "arrivalGroup": 4
+    },
+    "hunt": {
+     "lungeCost": 10,
+     "missRest": 15
+    }
+   }
+  },
+  "patches": {
+   "agouti": {
+    "quit": 303,
+    "gud": 0.2243,
+    "onFood": 0.5842
+   },
+   "howler": {
+    "quit": 184,
+    "gud": 0.1693,
+    "onFood": 0.337
+   },
+   "capybara": {
+    "quit": 105,
+    "gud": 0.3871,
+    "onFood": 0.6952
+   },
+   "tapir": {
+    "quit": 36,
+    "gud": 0.4639,
+    "onFood": 0.8889
+   }
+  },
+  "samples": 42701,
+  "animals": 2046
+ },
+ "s1001-g0.6-clamp.json": {
+  "meta": {
+   "seed": 1001,
+   "to": 0.6,
+   "set": {
+    "pullClamp": 0.5
+   },
+   "evolve": 1800,
+   "window": 180,
+   "every": 2,
+   "switchFp": "6af06456",
+   "inputs": [
+    "threat ↺",
+    "threat ↑",
+    "threat near",
+    "food ↺",
+    "food ↑",
+    "food pull",
+    "food here",
+    "kin ↺",
+    "kin ↑",
+    "kin near",
+    "crowding",
+    "energy",
+    "age",
+    "can breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "NH": 8,
+   "NO": 6,
+   "outputs": [
+    "turn",
+    "throttle",
+    "head down",
+    "breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "meanFoliage": 0.3224,
+   "manifest": {
+    "format": "vivarium-run",
+    "version": 1,
+    "code": "js/vivarium.js?v=46",
+    "seed": 1001,
+    "world": "brains",
+    "t": 2040,
+    "toggles": {
+     "river": false,
+     "sexual": false,
+     "traitCosts": true,
+     "predators": false,
+     "alarm": false
+    },
+    "params": {
+     "headDownSense": 0.4,
+     "scanIntake": 0,
+     "births": true,
+     "foodSense": 1,
+     "pullClamp": 0.5,
+     "hybridPenalty": 0,
+     "riverOffAt": 0,
+     "alarmRate": 0,
+     "ethoFrom": 0,
+     "capScale": 1.6,
+     "mutationRate": 0,
+     "growth": 0.6,
+     "satiety": 0.65,
+     "arrivalGroup": 4
+    },
+    "hunt": {
+     "lungeCost": 10,
+     "missRest": 15
+    }
+   }
+  },
+  "patches": {
+   "agouti": {
+    "quit": 223,
+    "gud": 0.1419,
+    "onFood": 0.2691
+   },
+   "howler": {
+    "quit": 514,
+    "gud": 0.1486,
+    "onFood": 0.3327
+   },
+   "capybara": {
+    "quit": 378,
+    "gud": 0.217,
+    "onFood": 0.6058
+   },
+   "tapir": {
+    "quit": 78,
+    "gud": 0.1942,
+    "onFood": 0.5256
+   }
+  },
+  "samples": 24694,
+  "animals": 1804
+ },
+ "s1001-g0.6.json": {
+  "meta": {
+   "seed": 1001,
+   "to": 0.6,
+   "set": {},
+   "evolve": 1800,
+   "window": 180,
+   "every": 2,
+   "switchFp": "6af06456",
+   "inputs": [
+    "threat ↺",
+    "threat ↑",
+    "threat near",
+    "food ↺",
+    "food ↑",
+    "food pull",
+    "food here",
+    "kin ↺",
+    "kin ↑",
+    "kin near",
+    "crowding",
+    "energy",
+    "age",
+    "can breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "NH": 8,
+   "NO": 6,
+   "outputs": [
+    "turn",
+    "throttle",
+    "head down",
+    "breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "meanFoliage": 0.3258,
+   "manifest": {
+    "format": "vivarium-run",
+    "version": 1,
+    "code": "js/vivarium.js?v=46",
+    "seed": 1001,
+    "world": "brains",
+    "t": 2040,
+    "toggles": {
+     "river": false,
+     "sexual": false,
+     "traitCosts": true,
+     "predators": false,
+     "alarm": false
+    },
+    "params": {
+     "headDownSense": 0.4,
+     "scanIntake": 0,
+     "births": true,
+     "foodSense": 1,
+     "pullClamp": -1,
+     "hybridPenalty": 0,
+     "riverOffAt": 0,
+     "alarmRate": 0,
+     "ethoFrom": 0,
+     "capScale": 1.6,
+     "mutationRate": 0,
+     "growth": 0.6,
+     "satiety": 0.65,
+     "arrivalGroup": 4
+    },
+    "hunt": {
+     "lungeCost": 10,
+     "missRest": 15
+    }
+   }
+  },
+  "patches": {
+   "agouti": {
+    "quit": 260,
+    "gud": 0.1325,
+    "onFood": 0.1923
+   },
+   "howler": {
+    "quit": 652,
+    "gud": 0.1416,
+    "onFood": 0.2669
+   },
+   "capybara": {
+    "quit": 407,
+    "gud": 0.2231,
+    "onFood": 0.6634
+   },
+   "tapir": {
+    "quit": 75,
+    "gud": 0.2021,
+    "onFood": 0.48
+   }
+  },
+  "samples": 24545,
+  "animals": 1791
+ },
+ "s1001-g1.6-clamp.json": {
+  "meta": {
+   "seed": 1001,
+   "to": 1.6,
+   "set": {
+    "pullClamp": 0.5
+   },
+   "evolve": 1800,
+   "window": 180,
+   "every": 2,
+   "switchFp": "6af06456",
+   "inputs": [
+    "threat ↺",
+    "threat ↑",
+    "threat near",
+    "food ↺",
+    "food ↑",
+    "food pull",
+    "food here",
+    "kin ↺",
+    "kin ↑",
+    "kin near",
+    "crowding",
+    "energy",
+    "age",
+    "can breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "NH": 8,
+   "NO": 6,
+   "outputs": [
+    "turn",
+    "throttle",
+    "head down",
+    "breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "meanFoliage": 0.5699,
+   "manifest": {
+    "format": "vivarium-run",
+    "version": 1,
+    "code": "js/vivarium.js?v=46",
+    "seed": 1001,
+    "world": "brains",
+    "t": 2040,
+    "toggles": {
+     "river": false,
+     "sexual": false,
+     "traitCosts": true,
+     "predators": false,
+     "alarm": false
+    },
+    "params": {
+     "headDownSense": 0.4,
+     "scanIntake": 0,
+     "births": true,
+     "foodSense": 1,
+     "pullClamp": 0.5,
+     "hybridPenalty": 0,
+     "riverOffAt": 0,
+     "alarmRate": 0,
+     "ethoFrom": 0,
+     "capScale": 1.6,
+     "mutationRate": 0,
+     "growth": 1.6,
+     "satiety": 0.65,
+     "arrivalGroup": 4
+    },
+    "hunt": {
+     "lungeCost": 10,
+     "missRest": 15
+    }
+   }
+  },
+  "patches": {
+   "agouti": {
+    "quit": 62,
+    "gud": 0.243,
+    "onFood": 0.5968
+   },
+   "howler": {
+    "quit": 273,
+    "gud": 0.2241,
+    "onFood": 0.6227
+   },
+   "capybara": {
+    "quit": 166,
+    "gud": 0.4068,
+    "onFood": 0.8072
+   },
+   "tapir": {
+    "quit": 26,
+    "gud": 0.281,
+    "onFood": 0.5385
+   }
+  },
+  "samples": 40261,
+  "animals": 1980
+ },
+ "s1001-g1.6.json": {
+  "meta": {
+   "seed": 1001,
+   "to": 1.6,
+   "set": {},
+   "evolve": 1800,
+   "window": 180,
+   "every": 2,
+   "switchFp": "6af06456",
+   "inputs": [
+    "threat ↺",
+    "threat ↑",
+    "threat near",
+    "food ↺",
+    "food ↑",
+    "food pull",
+    "food here",
+    "kin ↺",
+    "kin ↑",
+    "kin near",
+    "crowding",
+    "energy",
+    "age",
+    "can breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "NH": 8,
+   "NO": 6,
+   "outputs": [
+    "turn",
+    "throttle",
+    "head down",
+    "breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "meanFoliage": 0.5683,
+   "manifest": {
+    "format": "vivarium-run",
+    "version": 1,
+    "code": "js/vivarium.js?v=46",
+    "seed": 1001,
+    "world": "brains",
+    "t": 2040,
+    "toggles": {
+     "river": false,
+     "sexual": false,
+     "traitCosts": true,
+     "predators": false,
+     "alarm": false
+    },
+    "params": {
+     "headDownSense": 0.4,
+     "scanIntake": 0,
+     "births": true,
+     "foodSense": 1,
+     "pullClamp": -1,
+     "hybridPenalty": 0,
+     "riverOffAt": 0,
+     "alarmRate": 0,
+     "ethoFrom": 0,
+     "capScale": 1.6,
+     "mutationRate": 0,
+     "growth": 1.6,
+     "satiety": 0.65,
+     "arrivalGroup": 4
+    },
+    "hunt": {
+     "lungeCost": 10,
+     "missRest": 15
+    }
+   }
+  },
+  "patches": {
+   "agouti": {
+    "quit": 96,
+    "gud": 0.2146,
+    "onFood": 0.5729
+   },
+   "howler": {
+    "quit": 328,
+    "gud": 0.2185,
+    "onFood": 0.564
+   },
+   "capybara": {
+    "quit": 124,
+    "gud": 0.429,
+    "onFood": 0.8468
+   },
+   "tapir": {
+    "quit": 21,
+    "gud": 0.324,
+    "onFood": 0.8095
+   }
+  },
+  "samples": 40642,
+  "animals": 1980
+ },
+ "s1002-g0.6-clamp.json": {
+  "meta": {
+   "seed": 1002,
+   "to": 0.6,
+   "set": {
+    "pullClamp": 0.5
+   },
+   "evolve": 1800,
+   "window": 180,
+   "every": 2,
+   "switchFp": "6664545d",
+   "inputs": [
+    "threat ↺",
+    "threat ↑",
+    "threat near",
+    "food ↺",
+    "food ↑",
+    "food pull",
+    "food here",
+    "kin ↺",
+    "kin ↑",
+    "kin near",
+    "crowding",
+    "energy",
+    "age",
+    "can breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "NH": 8,
+   "NO": 6,
+   "outputs": [
+    "turn",
+    "throttle",
+    "head down",
+    "breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "meanFoliage": 0.3166,
+   "manifest": {
+    "format": "vivarium-run",
+    "version": 1,
+    "code": "js/vivarium.js?v=46",
+    "seed": 1002,
+    "world": "brains",
+    "t": 2040,
+    "toggles": {
+     "river": false,
+     "sexual": false,
+     "traitCosts": true,
+     "predators": false,
+     "alarm": false
+    },
+    "params": {
+     "headDownSense": 0.4,
+     "scanIntake": 0,
+     "births": true,
+     "foodSense": 1,
+     "pullClamp": 0.5,
+     "hybridPenalty": 0,
+     "riverOffAt": 0,
+     "alarmRate": 0,
+     "ethoFrom": 0,
+     "capScale": 1.6,
+     "mutationRate": 0,
+     "growth": 0.6,
+     "satiety": 0.65,
+     "arrivalGroup": 4
+    },
+    "hunt": {
+     "lungeCost": 10,
+     "missRest": 15
+    }
+   }
+  },
+  "patches": {
+   "agouti": {
+    "quit": 132,
+    "gud": 0.131,
+    "onFood": 0.2121
+   },
+   "howler": {
+    "quit": 246,
+    "gud": 0.1449,
+    "onFood": 0.2886
+   },
+   "capybara": {
+    "quit": 500,
+    "gud": 0.207,
+    "onFood": 0.61
+   },
+   "tapir": {
+    "quit": 93,
+    "gud": 0.1984,
+    "onFood": 0.6344
+   }
+  },
+  "samples": 24211,
+  "animals": 1775
+ },
+ "s1002-g0.6.json": {
+  "meta": {
+   "seed": 1002,
+   "to": 0.6,
+   "set": {},
+   "evolve": 1800,
+   "window": 180,
+   "every": 2,
+   "switchFp": "6664545d",
+   "inputs": [
+    "threat ↺",
+    "threat ↑",
+    "threat near",
+    "food ↺",
+    "food ↑",
+    "food pull",
+    "food here",
+    "kin ↺",
+    "kin ↑",
+    "kin near",
+    "crowding",
+    "energy",
+    "age",
+    "can breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "NH": 8,
+   "NO": 6,
+   "outputs": [
+    "turn",
+    "throttle",
+    "head down",
+    "breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "meanFoliage": 0.3208,
+   "manifest": {
+    "format": "vivarium-run",
+    "version": 1,
+    "code": "js/vivarium.js?v=46",
+    "seed": 1002,
+    "world": "brains",
+    "t": 2040,
+    "toggles": {
+     "river": false,
+     "sexual": false,
+     "traitCosts": true,
+     "predators": false,
+     "alarm": false
+    },
+    "params": {
+     "headDownSense": 0.4,
+     "scanIntake": 0,
+     "births": true,
+     "foodSense": 1,
+     "pullClamp": -1,
+     "hybridPenalty": 0,
+     "riverOffAt": 0,
+     "alarmRate": 0,
+     "ethoFrom": 0,
+     "capScale": 1.6,
+     "mutationRate": 0,
+     "growth": 0.6,
+     "satiety": 0.65,
+     "arrivalGroup": 4
+    },
+    "hunt": {
+     "lungeCost": 10,
+     "missRest": 15
+    }
+   }
+  },
+  "patches": {
+   "agouti": {
+    "quit": 271,
+    "gud": 0.1282,
+    "onFood": 0.2435
+   },
+   "howler": {
+    "quit": 356,
+    "gud": 0.1302,
+    "onFood": 0.2444
+   },
+   "capybara": {
+    "quit": 513,
+    "gud": 0.213,
+    "onFood": 0.6101
+   },
+   "tapir": {
+    "quit": 86,
+    "gud": 0.1948,
+    "onFood": 0.593
+   }
+  },
+  "samples": 24315,
+  "animals": 1745
+ },
+ "s1002-g1.6-clamp.json": {
+  "meta": {
+   "seed": 1002,
+   "to": 1.6,
+   "set": {
+    "pullClamp": 0.5
+   },
+   "evolve": 1800,
+   "window": 180,
+   "every": 2,
+   "switchFp": "6664545d",
+   "inputs": [
+    "threat ↺",
+    "threat ↑",
+    "threat near",
+    "food ↺",
+    "food ↑",
+    "food pull",
+    "food here",
+    "kin ↺",
+    "kin ↑",
+    "kin near",
+    "crowding",
+    "energy",
+    "age",
+    "can breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "NH": 8,
+   "NO": 6,
+   "outputs": [
+    "turn",
+    "throttle",
+    "head down",
+    "breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "meanFoliage": 0.5598,
+   "manifest": {
+    "format": "vivarium-run",
+    "version": 1,
+    "code": "js/vivarium.js?v=46",
+    "seed": 1002,
+    "world": "brains",
+    "t": 2040,
+    "toggles": {
+     "river": false,
+     "sexual": false,
+     "traitCosts": true,
+     "predators": false,
+     "alarm": false
+    },
+    "params": {
+     "headDownSense": 0.4,
+     "scanIntake": 0,
+     "births": true,
+     "foodSense": 1,
+     "pullClamp": 0.5,
+     "hybridPenalty": 0,
+     "riverOffAt": 0,
+     "alarmRate": 0,
+     "ethoFrom": 0,
+     "capScale": 1.6,
+     "mutationRate": 0,
+     "growth": 1.6,
+     "satiety": 0.65,
+     "arrivalGroup": 4
+    },
+    "hunt": {
+     "lungeCost": 10,
+     "missRest": 15
+    }
+   }
+  },
+  "patches": {
+   "agouti": {
+    "quit": 134,
+    "gud": 0.2115,
+    "onFood": 0.5075
+   },
+   "howler": {
+    "quit": 135,
+    "gud": 0.178,
+    "onFood": 0.4296
+   },
+   "capybara": {
+    "quit": 140,
+    "gud": 0.3983,
+    "onFood": 0.7714
+   },
+   "tapir": {
+    "quit": 27,
+    "gud": 0.4957,
+    "onFood": 0.8889
+   }
+  },
+  "samples": 39901,
+  "animals": 1963
+ },
+ "s1002-g1.6.json": {
+  "meta": {
+   "seed": 1002,
+   "to": 1.6,
+   "set": {},
+   "evolve": 1800,
+   "window": 180,
+   "every": 2,
+   "switchFp": "6664545d",
+   "inputs": [
+    "threat ↺",
+    "threat ↑",
+    "threat near",
+    "food ↺",
+    "food ↑",
+    "food pull",
+    "food here",
+    "kin ↺",
+    "kin ↑",
+    "kin near",
+    "crowding",
+    "energy",
+    "age",
+    "can breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "NH": 8,
+   "NO": 6,
+   "outputs": [
+    "turn",
+    "throttle",
+    "head down",
+    "breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "meanFoliage": 0.5456,
+   "manifest": {
+    "format": "vivarium-run",
+    "version": 1,
+    "code": "js/vivarium.js?v=46",
+    "seed": 1002,
+    "world": "brains",
+    "t": 2040,
+    "toggles": {
+     "river": false,
+     "sexual": false,
+     "traitCosts": true,
+     "predators": false,
+     "alarm": false
+    },
+    "params": {
+     "headDownSense": 0.4,
+     "scanIntake": 0,
+     "births": true,
+     "foodSense": 1,
+     "pullClamp": -1,
+     "hybridPenalty": 0,
+     "riverOffAt": 0,
+     "alarmRate": 0,
+     "ethoFrom": 0,
+     "capScale": 1.6,
+     "mutationRate": 0,
+     "growth": 1.6,
+     "satiety": 0.65,
+     "arrivalGroup": 4
+    },
+    "hunt": {
+     "lungeCost": 10,
+     "missRest": 15
+    }
+   }
+  },
+  "patches": {
+   "agouti": {
+    "quit": 154,
+    "gud": 0.1866,
+    "onFood": 0.487
+   },
+   "howler": {
+    "quit": 153,
+    "gud": 0.1628,
+    "onFood": 0.3137
+   },
+   "capybara": {
+    "quit": 107,
+    "gud": 0.39,
+    "onFood": 0.8692
+   },
+   "tapir": {
+    "quit": 30,
+    "gud": 0.5041,
+    "onFood": 0.9333
+   }
+  },
+  "samples": 40523,
+  "animals": 1952
+ },
+ "s1003-g0.6-clamp.json": {
+  "meta": {
+   "seed": 1003,
+   "to": 0.6,
+   "set": {
+    "pullClamp": 0.5
+   },
+   "evolve": 1800,
+   "window": 180,
+   "every": 2,
+   "switchFp": "288f9593",
+   "inputs": [
+    "threat ↺",
+    "threat ↑",
+    "threat near",
+    "food ↺",
+    "food ↑",
+    "food pull",
+    "food here",
+    "kin ↺",
+    "kin ↑",
+    "kin near",
+    "crowding",
+    "energy",
+    "age",
+    "can breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "NH": 8,
+   "NO": 6,
+   "outputs": [
+    "turn",
+    "throttle",
+    "head down",
+    "breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "meanFoliage": 0.3142,
+   "manifest": {
+    "format": "vivarium-run",
+    "version": 1,
+    "code": "js/vivarium.js?v=46",
+    "seed": 1003,
+    "world": "brains",
+    "t": 2040,
+    "toggles": {
+     "river": false,
+     "sexual": false,
+     "traitCosts": true,
+     "predators": false,
+     "alarm": false
+    },
+    "params": {
+     "headDownSense": 0.4,
+     "scanIntake": 0,
+     "births": true,
+     "foodSense": 1,
+     "pullClamp": 0.5,
+     "hybridPenalty": 0,
+     "riverOffAt": 0,
+     "alarmRate": 0,
+     "ethoFrom": 0,
+     "capScale": 1.6,
+     "mutationRate": 0,
+     "growth": 0.6,
+     "satiety": 0.65,
+     "arrivalGroup": 4
+    },
+    "hunt": {
+     "lungeCost": 10,
+     "missRest": 15
+    }
+   }
+  },
+  "patches": {
+   "agouti": {
+    "quit": 445,
+    "gud": 0.1477,
+    "onFood": 0.2674
+   },
+   "howler": {
+    "quit": 326,
+    "gud": 0.1333,
+    "onFood": 0.2699
+   },
+   "capybara": {
+    "quit": 376,
+    "gud": 0.2122,
+    "onFood": 0.6064
+   },
+   "tapir": {
+    "quit": 96,
+    "gud": 0.2197,
+    "onFood": 0.6563
+   }
+  },
+  "samples": 23720,
+  "animals": 1792
+ },
+ "s1003-g0.6.json": {
+  "meta": {
+   "seed": 1003,
+   "to": 0.6,
+   "set": {},
+   "evolve": 1800,
+   "window": 180,
+   "every": 2,
+   "switchFp": "288f9593",
+   "inputs": [
+    "threat ↺",
+    "threat ↑",
+    "threat near",
+    "food ↺",
+    "food ↑",
+    "food pull",
+    "food here",
+    "kin ↺",
+    "kin ↑",
+    "kin near",
+    "crowding",
+    "energy",
+    "age",
+    "can breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "NH": 8,
+   "NO": 6,
+   "outputs": [
+    "turn",
+    "throttle",
+    "head down",
+    "breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "meanFoliage": 0.3133,
+   "manifest": {
+    "format": "vivarium-run",
+    "version": 1,
+    "code": "js/vivarium.js?v=46",
+    "seed": 1003,
+    "world": "brains",
+    "t": 2040,
+    "toggles": {
+     "river": false,
+     "sexual": false,
+     "traitCosts": true,
+     "predators": false,
+     "alarm": false
+    },
+    "params": {
+     "headDownSense": 0.4,
+     "scanIntake": 0,
+     "births": true,
+     "foodSense": 1,
+     "pullClamp": -1,
+     "hybridPenalty": 0,
+     "riverOffAt": 0,
+     "alarmRate": 0,
+     "ethoFrom": 0,
+     "capScale": 1.6,
+     "mutationRate": 0,
+     "growth": 0.6,
+     "satiety": 0.65,
+     "arrivalGroup": 4
+    },
+    "hunt": {
+     "lungeCost": 10,
+     "missRest": 15
+    }
+   }
+  },
+  "patches": {
+   "agouti": {
+    "quit": 396,
+    "gud": 0.1378,
+    "onFood": 0.2828
+   },
+   "howler": {
+    "quit": 526,
+    "gud": 0.1299,
+    "onFood": 0.249
+   },
+   "capybara": {
+    "quit": 407,
+    "gud": 0.2127,
+    "onFood": 0.5381
+   },
+   "tapir": {
+    "quit": 97,
+    "gud": 0.2274,
+    "onFood": 0.6598
+   }
+  },
+  "samples": 23352,
+  "animals": 1772
+ },
+ "s1003-g1.6-clamp.json": {
+  "meta": {
+   "seed": 1003,
+   "to": 1.6,
+   "set": {
+    "pullClamp": 0.5
+   },
+   "evolve": 1800,
+   "window": 180,
+   "every": 2,
+   "switchFp": "288f9593",
+   "inputs": [
+    "threat ↺",
+    "threat ↑",
+    "threat near",
+    "food ↺",
+    "food ↑",
+    "food pull",
+    "food here",
+    "kin ↺",
+    "kin ↑",
+    "kin near",
+    "crowding",
+    "energy",
+    "age",
+    "can breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "NH": 8,
+   "NO": 6,
+   "outputs": [
+    "turn",
+    "throttle",
+    "head down",
+    "breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "meanFoliage": 0.5667,
+   "manifest": {
+    "format": "vivarium-run",
+    "version": 1,
+    "code": "js/vivarium.js?v=46",
+    "seed": 1003,
+    "world": "brains",
+    "t": 2040,
+    "toggles": {
+     "river": false,
+     "sexual": false,
+     "traitCosts": true,
+     "predators": false,
+     "alarm": false
+    },
+    "params": {
+     "headDownSense": 0.4,
+     "scanIntake": 0,
+     "births": true,
+     "foodSense": 1,
+     "pullClamp": 0.5,
+     "hybridPenalty": 0,
+     "riverOffAt": 0,
+     "alarmRate": 0,
+     "ethoFrom": 0,
+     "capScale": 1.6,
+     "mutationRate": 0,
+     "growth": 1.6,
+     "satiety": 0.65,
+     "arrivalGroup": 4
+    },
+    "hunt": {
+     "lungeCost": 10,
+     "missRest": 15
+    }
+   }
+  },
+  "patches": {
+   "agouti": {
+    "quit": 431,
+    "gud": 0.2404,
+    "onFood": 0.6497
+   },
+   "howler": {
+    "quit": 77,
+    "gud": 0.1785,
+    "onFood": 0.4026
+   },
+   "capybara": {
+    "quit": 308,
+    "gud": 0.4433,
+    "onFood": 0.8766
+   },
+   "tapir": {
+    "quit": 64,
+    "gud": 0.4956,
+    "onFood": 0.9063
+   }
+  },
+  "samples": 40125,
+  "animals": 1995
+ },
+ "s1003-g1.6.json": {
+  "meta": {
+   "seed": 1003,
+   "to": 1.6,
+   "set": {},
+   "evolve": 1800,
+   "window": 180,
+   "every": 2,
+   "switchFp": "288f9593",
+   "inputs": [
+    "threat ↺",
+    "threat ↑",
+    "threat near",
+    "food ↺",
+    "food ↑",
+    "food pull",
+    "food here",
+    "kin ↺",
+    "kin ↑",
+    "kin near",
+    "crowding",
+    "energy",
+    "age",
+    "can breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "NH": 8,
+   "NO": 6,
+   "outputs": [
+    "turn",
+    "throttle",
+    "head down",
+    "breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "meanFoliage": 0.5563,
+   "manifest": {
+    "format": "vivarium-run",
+    "version": 1,
+    "code": "js/vivarium.js?v=46",
+    "seed": 1003,
+    "world": "brains",
+    "t": 2040,
+    "toggles": {
+     "river": false,
+     "sexual": false,
+     "traitCosts": true,
+     "predators": false,
+     "alarm": false
+    },
+    "params": {
+     "headDownSense": 0.4,
+     "scanIntake": 0,
+     "births": true,
+     "foodSense": 1,
+     "pullClamp": -1,
+     "hybridPenalty": 0,
+     "riverOffAt": 0,
+     "alarmRate": 0,
+     "ethoFrom": 0,
+     "capScale": 1.6,
+     "mutationRate": 0,
+     "growth": 1.6,
+     "satiety": 0.65,
+     "arrivalGroup": 4
+    },
+    "hunt": {
+     "lungeCost": 10,
+     "missRest": 15
+    }
+   }
+  },
+  "patches": {
+   "agouti": {
+    "quit": 268,
+    "gud": 0.2387,
+    "onFood": 0.5746
+   },
+   "howler": {
+    "quit": 109,
+    "gud": 0.1973,
+    "onFood": 0.3853
+   },
+   "capybara": {
+    "quit": 346,
+    "gud": 0.451,
+    "onFood": 0.9104
+   },
+   "tapir": {
+    "quit": 79,
+    "gud": 0.5091,
+    "onFood": 0.962
+   }
+  },
+  "samples": 40037,
+  "animals": 1993
+ },
+ "s1004-g0.6-clamp.json": {
+  "meta": {
+   "seed": 1004,
+   "to": 0.6,
+   "set": {
+    "pullClamp": 0.5
+   },
+   "evolve": 1800,
+   "window": 180,
+   "every": 2,
+   "switchFp": "129fee5a",
+   "inputs": [
+    "threat ↺",
+    "threat ↑",
+    "threat near",
+    "food ↺",
+    "food ↑",
+    "food pull",
+    "food here",
+    "kin ↺",
+    "kin ↑",
+    "kin near",
+    "crowding",
+    "energy",
+    "age",
+    "can breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "NH": 8,
+   "NO": 6,
+   "outputs": [
+    "turn",
+    "throttle",
+    "head down",
+    "breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "meanFoliage": 0.3029,
+   "manifest": {
+    "format": "vivarium-run",
+    "version": 1,
+    "code": "js/vivarium.js?v=46",
+    "seed": 1004,
+    "world": "brains",
+    "t": 2040,
+    "toggles": {
+     "river": false,
+     "sexual": false,
+     "traitCosts": true,
+     "predators": false,
+     "alarm": false
+    },
+    "params": {
+     "headDownSense": 0.4,
+     "scanIntake": 0,
+     "births": true,
+     "foodSense": 1,
+     "pullClamp": 0.5,
+     "hybridPenalty": 0,
+     "riverOffAt": 0,
+     "alarmRate": 0,
+     "ethoFrom": 0,
+     "capScale": 1.6,
+     "mutationRate": 0,
+     "growth": 0.6,
+     "satiety": 0.65,
+     "arrivalGroup": 4
+    },
+    "hunt": {
+     "lungeCost": 10,
+     "missRest": 15
+    }
+   }
+  },
+  "patches": {
+   "agouti": {
+    "quit": 108,
+    "gud": 0.1439,
+    "onFood": 0.2963
+   },
+   "howler": {
+    "quit": 349,
+    "gud": 0.1369,
+    "onFood": 0.3324
+   },
+   "capybara": {
+    "quit": 277,
+    "gud": 0.2106,
+    "onFood": 0.574
+   },
+   "tapir": {
+    "quit": 75,
+    "gud": 0.2302,
+    "onFood": 0.76
+   }
+  },
+  "samples": 24017,
+  "animals": 1748
+ },
+ "s1004-g0.6.json": {
+  "meta": {
+   "seed": 1004,
+   "to": 0.6,
+   "set": {},
+   "evolve": 1800,
+   "window": 180,
+   "every": 2,
+   "switchFp": "129fee5a",
+   "inputs": [
+    "threat ↺",
+    "threat ↑",
+    "threat near",
+    "food ↺",
+    "food ↑",
+    "food pull",
+    "food here",
+    "kin ↺",
+    "kin ↑",
+    "kin near",
+    "crowding",
+    "energy",
+    "age",
+    "can breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "NH": 8,
+   "NO": 6,
+   "outputs": [
+    "turn",
+    "throttle",
+    "head down",
+    "breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "meanFoliage": 0.3055,
+   "manifest": {
+    "format": "vivarium-run",
+    "version": 1,
+    "code": "js/vivarium.js?v=46",
+    "seed": 1004,
+    "world": "brains",
+    "t": 2040,
+    "toggles": {
+     "river": false,
+     "sexual": false,
+     "traitCosts": true,
+     "predators": false,
+     "alarm": false
+    },
+    "params": {
+     "headDownSense": 0.4,
+     "scanIntake": 0,
+     "births": true,
+     "foodSense": 1,
+     "pullClamp": -1,
+     "hybridPenalty": 0,
+     "riverOffAt": 0,
+     "alarmRate": 0,
+     "ethoFrom": 0,
+     "capScale": 1.6,
+     "mutationRate": 0,
+     "growth": 0.6,
+     "satiety": 0.65,
+     "arrivalGroup": 4
+    },
+    "hunt": {
+     "lungeCost": 10,
+     "missRest": 15
+    }
+   }
+  },
+  "patches": {
+   "agouti": {
+    "quit": 149,
+    "gud": 0.1306,
+    "onFood": 0.3557
+   },
+   "howler": {
+    "quit": 467,
+    "gud": 0.1303,
+    "onFood": 0.2848
+   },
+   "capybara": {
+    "quit": 225,
+    "gud": 0.2066,
+    "onFood": 0.6089
+   },
+   "tapir": {
+    "quit": 67,
+    "gud": 0.2219,
+    "onFood": 0.6866
+   }
+  },
+  "samples": 23983,
+  "animals": 1759
+ },
+ "s1004-g1.6-clamp.json": {
+  "meta": {
+   "seed": 1004,
+   "to": 1.6,
+   "set": {
+    "pullClamp": 0.5
+   },
+   "evolve": 1800,
+   "window": 180,
+   "every": 2,
+   "switchFp": "129fee5a",
+   "inputs": [
+    "threat ↺",
+    "threat ↑",
+    "threat near",
+    "food ↺",
+    "food ↑",
+    "food pull",
+    "food here",
+    "kin ↺",
+    "kin ↑",
+    "kin near",
+    "crowding",
+    "energy",
+    "age",
+    "can breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "NH": 8,
+   "NO": 6,
+   "outputs": [
+    "turn",
+    "throttle",
+    "head down",
+    "breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "meanFoliage": 0.5345,
+   "manifest": {
+    "format": "vivarium-run",
+    "version": 1,
+    "code": "js/vivarium.js?v=46",
+    "seed": 1004,
+    "world": "brains",
+    "t": 2040,
+    "toggles": {
+     "river": false,
+     "sexual": false,
+     "traitCosts": true,
+     "predators": false,
+     "alarm": false
+    },
+    "params": {
+     "headDownSense": 0.4,
+     "scanIntake": 0,
+     "births": true,
+     "foodSense": 1,
+     "pullClamp": 0.5,
+     "hybridPenalty": 0,
+     "riverOffAt": 0,
+     "alarmRate": 0,
+     "ethoFrom": 0,
+     "capScale": 1.6,
+     "mutationRate": 0,
+     "growth": 1.6,
+     "satiety": 0.65,
+     "arrivalGroup": 4
+    },
+    "hunt": {
+     "lungeCost": 10,
+     "missRest": 15
+    }
+   }
+  },
+  "patches": {
+   "agouti": {
+    "quit": 97,
+    "gud": 0.2097,
+    "onFood": 0.7216
+   },
+   "howler": {
+    "quit": 123,
+    "gud": 0.208,
+    "onFood": 0.5366
+   },
+   "capybara": {
+    "quit": 102,
+    "gud": 0.4276,
+    "onFood": 0.9118
+   },
+   "tapir": {
+    "quit": 97,
+    "gud": 0.5222,
+    "onFood": 0.9485
+   }
+  },
+  "samples": 40356,
+  "animals": 1949
+ },
+ "s1004-g1.6.json": {
+  "meta": {
+   "seed": 1004,
+   "to": 1.6,
+   "set": {},
+   "evolve": 1800,
+   "window": 180,
+   "every": 2,
+   "switchFp": "129fee5a",
+   "inputs": [
+    "threat ↺",
+    "threat ↑",
+    "threat near",
+    "food ↺",
+    "food ↑",
+    "food pull",
+    "food here",
+    "kin ↺",
+    "kin ↑",
+    "kin near",
+    "crowding",
+    "energy",
+    "age",
+    "can breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "NH": 8,
+   "NO": 6,
+   "outputs": [
+    "turn",
+    "throttle",
+    "head down",
+    "breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "meanFoliage": 0.5288,
+   "manifest": {
+    "format": "vivarium-run",
+    "version": 1,
+    "code": "js/vivarium.js?v=46",
+    "seed": 1004,
+    "world": "brains",
+    "t": 2040,
+    "toggles": {
+     "river": false,
+     "sexual": false,
+     "traitCosts": true,
+     "predators": false,
+     "alarm": false
+    },
+    "params": {
+     "headDownSense": 0.4,
+     "scanIntake": 0,
+     "births": true,
+     "foodSense": 1,
+     "pullClamp": -1,
+     "hybridPenalty": 0,
+     "riverOffAt": 0,
+     "alarmRate": 0,
+     "ethoFrom": 0,
+     "capScale": 1.6,
+     "mutationRate": 0,
+     "growth": 1.6,
+     "satiety": 0.65,
+     "arrivalGroup": 4
+    },
+    "hunt": {
+     "lungeCost": 10,
+     "missRest": 15
+    }
+   }
+  },
+  "patches": {
+   "agouti": {
+    "quit": 145,
+    "gud": 0.2122,
+    "onFood": 0.7655
+   },
+   "howler": {
+    "quit": 129,
+    "gud": 0.1953,
+    "onFood": 0.5349
+   },
+   "capybara": {
+    "quit": 112,
+    "gud": 0.4922,
+    "onFood": 0.9196
+   },
+   "tapir": {
+    "quit": 121,
+    "gud": 0.5323,
+    "onFood": 0.9752
+   }
+  },
+  "samples": 40746,
+  "animals": 1944
+ },
+ "s1005-g0.6-clamp.json": {
+  "meta": {
+   "seed": 1005,
+   "to": 0.6,
+   "set": {
+    "pullClamp": 0.5
+   },
+   "evolve": 1800,
+   "window": 180,
+   "every": 2,
+   "switchFp": "93625842",
+   "inputs": [
+    "threat ↺",
+    "threat ↑",
+    "threat near",
+    "food ↺",
+    "food ↑",
+    "food pull",
+    "food here",
+    "kin ↺",
+    "kin ↑",
+    "kin near",
+    "crowding",
+    "energy",
+    "age",
+    "can breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "NH": 8,
+   "NO": 6,
+   "outputs": [
+    "turn",
+    "throttle",
+    "head down",
+    "breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "meanFoliage": 0.3153,
+   "manifest": {
+    "format": "vivarium-run",
+    "version": 1,
+    "code": "js/vivarium.js?v=46",
+    "seed": 1005,
+    "world": "brains",
+    "t": 2040,
+    "toggles": {
+     "river": false,
+     "sexual": false,
+     "traitCosts": true,
+     "predators": false,
+     "alarm": false
+    },
+    "params": {
+     "headDownSense": 0.4,
+     "scanIntake": 0,
+     "births": true,
+     "foodSense": 1,
+     "pullClamp": 0.5,
+     "hybridPenalty": 0,
+     "riverOffAt": 0,
+     "alarmRate": 0,
+     "ethoFrom": 0,
+     "capScale": 1.6,
+     "mutationRate": 0,
+     "growth": 0.6,
+     "satiety": 0.65,
+     "arrivalGroup": 4
+    },
+    "hunt": {
+     "lungeCost": 10,
+     "missRest": 15
+    }
+   }
+  },
+  "patches": {
+   "agouti": {
+    "quit": 187,
+    "gud": 0.1371,
+    "onFood": 0.2246
+   },
+   "howler": {
+    "quit": 613,
+    "gud": 0.1487,
+    "onFood": 0.3328
+   },
+   "capybara": {
+    "quit": 604,
+    "gud": 0.2034,
+    "onFood": 0.5894
+   },
+   "tapir": {
+    "quit": 75,
+    "gud": 0.2317,
+    "onFood": 0.5867
+   }
+  },
+  "samples": 23967,
+  "animals": 1717
+ },
+ "s1005-g0.6.json": {
+  "meta": {
+   "seed": 1005,
+   "to": 0.6,
+   "set": {},
+   "evolve": 1800,
+   "window": 180,
+   "every": 2,
+   "switchFp": "93625842",
+   "inputs": [
+    "threat ↺",
+    "threat ↑",
+    "threat near",
+    "food ↺",
+    "food ↑",
+    "food pull",
+    "food here",
+    "kin ↺",
+    "kin ↑",
+    "kin near",
+    "crowding",
+    "energy",
+    "age",
+    "can breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "NH": 8,
+   "NO": 6,
+   "outputs": [
+    "turn",
+    "throttle",
+    "head down",
+    "breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "meanFoliage": 0.3174,
+   "manifest": {
+    "format": "vivarium-run",
+    "version": 1,
+    "code": "js/vivarium.js?v=46",
+    "seed": 1005,
+    "world": "brains",
+    "t": 2040,
+    "toggles": {
+     "river": false,
+     "sexual": false,
+     "traitCosts": true,
+     "predators": false,
+     "alarm": false
+    },
+    "params": {
+     "headDownSense": 0.4,
+     "scanIntake": 0,
+     "births": true,
+     "foodSense": 1,
+     "pullClamp": -1,
+     "hybridPenalty": 0,
+     "riverOffAt": 0,
+     "alarmRate": 0,
+     "ethoFrom": 0,
+     "capScale": 1.6,
+     "mutationRate": 0,
+     "growth": 0.6,
+     "satiety": 0.65,
+     "arrivalGroup": 4
+    },
+    "hunt": {
+     "lungeCost": 10,
+     "missRest": 15
+    }
+   }
+  },
+  "patches": {
+   "agouti": {
+    "quit": 306,
+    "gud": 0.1271,
+    "onFood": 0.2549
+   },
+   "howler": {
+    "quit": 921,
+    "gud": 0.1394,
+    "onFood": 0.316
+   },
+   "capybara": {
+    "quit": 700,
+    "gud": 0.2053,
+    "onFood": 0.5657
+   },
+   "tapir": {
+    "quit": 88,
+    "gud": 0.2355,
+    "onFood": 0.6136
+   }
+  },
+  "samples": 23683,
+  "animals": 1703
+ },
+ "s1005-g1.6-clamp.json": {
+  "meta": {
+   "seed": 1005,
+   "to": 1.6,
+   "set": {
+    "pullClamp": 0.5
+   },
+   "evolve": 1800,
+   "window": 180,
+   "every": 2,
+   "switchFp": "93625842",
+   "inputs": [
+    "threat ↺",
+    "threat ↑",
+    "threat near",
+    "food ↺",
+    "food ↑",
+    "food pull",
+    "food here",
+    "kin ↺",
+    "kin ↑",
+    "kin near",
+    "crowding",
+    "energy",
+    "age",
+    "can breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "NH": 8,
+   "NO": 6,
+   "outputs": [
+    "turn",
+    "throttle",
+    "head down",
+    "breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "meanFoliage": 0.5654,
+   "manifest": {
+    "format": "vivarium-run",
+    "version": 1,
+    "code": "js/vivarium.js?v=46",
+    "seed": 1005,
+    "world": "brains",
+    "t": 2040,
+    "toggles": {
+     "river": false,
+     "sexual": false,
+     "traitCosts": true,
+     "predators": false,
+     "alarm": false
+    },
+    "params": {
+     "headDownSense": 0.4,
+     "scanIntake": 0,
+     "births": true,
+     "foodSense": 1,
+     "pullClamp": 0.5,
+     "hybridPenalty": 0,
+     "riverOffAt": 0,
+     "alarmRate": 0,
+     "ethoFrom": 0,
+     "capScale": 1.6,
+     "mutationRate": 0,
+     "growth": 1.6,
+     "satiety": 0.65,
+     "arrivalGroup": 4
+    },
+    "hunt": {
+     "lungeCost": 10,
+     "missRest": 15
+    }
+   }
+  },
+  "patches": {
+   "agouti": {
+    "quit": 94,
+    "gud": 0.1989,
+    "onFood": 0.5
+   },
+   "howler": {
+    "quit": 346,
+    "gud": 0.2018,
+    "onFood": 0.4393
+   },
+   "capybara": {
+    "quit": 374,
+    "gud": 0.3864,
+    "onFood": 0.8396
+   },
+   "tapir": {
+    "quit": 43,
+    "gud": 0.4786,
+    "onFood": 0.9767
+   }
+  },
+  "samples": 39243,
+  "animals": 1904
+ },
+ "s1005-g1.6.json": {
+  "meta": {
+   "seed": 1005,
+   "to": 1.6,
+   "set": {},
+   "evolve": 1800,
+   "window": 180,
+   "every": 2,
+   "switchFp": "93625842",
+   "inputs": [
+    "threat ↺",
+    "threat ↑",
+    "threat near",
+    "food ↺",
+    "food ↑",
+    "food pull",
+    "food here",
+    "kin ↺",
+    "kin ↑",
+    "kin near",
+    "crowding",
+    "energy",
+    "age",
+    "can breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "NH": 8,
+   "NO": 6,
+   "outputs": [
+    "turn",
+    "throttle",
+    "head down",
+    "breed",
+    "memory 1",
+    "memory 2"
+   ],
+   "meanFoliage": 0.5621,
+   "manifest": {
+    "format": "vivarium-run",
+    "version": 1,
+    "code": "js/vivarium.js?v=46",
+    "seed": 1005,
+    "world": "brains",
+    "t": 2040,
+    "toggles": {
+     "river": false,
+     "sexual": false,
+     "traitCosts": true,
+     "predators": false,
+     "alarm": false
+    },
+    "params": {
+     "headDownSense": 0.4,
+     "scanIntake": 0,
+     "births": true,
+     "foodSense": 1,
+     "pullClamp": -1,
+     "hybridPenalty": 0,
+     "riverOffAt": 0,
+     "alarmRate": 0,
+     "ethoFrom": 0,
+     "capScale": 1.6,
+     "mutationRate": 0,
+     "growth": 1.6,
+     "satiety": 0.65,
+     "arrivalGroup": 4
+    },
+    "hunt": {
+     "lungeCost": 10,
+     "missRest": 15
+    }
+   }
+  },
+  "patches": {
+   "agouti": {
+    "quit": 161,
+    "gud": 0.1663,
+    "onFood": 0.3602
+   },
+   "howler": {
+    "quit": 392,
+    "gud": 0.1674,
+    "onFood": 0.4362
+   },
+   "capybara": {
+    "quit": 330,
+    "gud": 0.3594,
+    "onFood": 0.797
+   },
+   "tapir": {
+    "quit": 74,
+    "gud": 0.5139,
+    "onFood": 0.9459
+   }
+  },
+  "samples": 39841,
+  "animals": 1898
+ }
+}
