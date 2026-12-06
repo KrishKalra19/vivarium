@@ -391,8 +391,16 @@
   function stopMR(){ var s = study; clearInterval(pollTimer); pollTimer = null;
     if(s.t2 != null) return revealMR('You revealed without an estimate.');
     study = null; $('fsStart').disabled = false; $('fsStop').disabled = true; V.setPaused(s.wasPaused); $('fsStatus').textContent = 'Stopped before session 2.'; }
+  // How-to text per method; the focal text is the one in index.html.
+  var HINTS = {
+    scan:'Pick a species and start. Every few sim-seconds the range pauses with a dashed circle around part of a group. Count the animals of that species inside it: <b>head down</b> (dark dot tucked onto the body, feeding) and <b>head up</b>. Type both, then Record (Enter moves between the boxes), or Lost count. Leave out animals that are fleeing. Needs Mixed A/B or Brains mode.',
+    trays:'Make your prediction, then place the trays: half where the surrounding vegetation is richest (gold outline), half where it’s poorest (blue, dashed). The trays don’t regrow, so the food left at the end is what foragers gave up on: the <b>giving-up density</b>. Works in any Behaviour mode.',
+    mr:'Session 1 sets traps (circles) and marks every animal of the species caught in them. After the gap, session 2 traps again and counts how many catches were already marked. From those three numbers you estimate the whole population, then see the truth. Works in any Behaviour mode.'
+  };
+  var focalHint = $('fsHint').innerHTML;
   function syncMode(){
     var m = $('fsMode').value;
+    $('fsHint').innerHTML = HINTS[m] || focalHint;
     $('fsTrayOpts').hidden = m !== 'trays';
     $('fsMrOpts').hidden = m !== 'mr';
     $('fsSpeciesRow').hidden = m === 'trays';

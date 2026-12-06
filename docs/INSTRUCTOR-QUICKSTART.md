@@ -3,7 +3,7 @@
 Vivarium is a browser simulation of a rainforest community whose animals' behaviour has *evolved*, not been scripted. Its **Field** tab is a practice range for behavioural observation methods. Every answer a student gives is scored against what the simulation knows really happened, which no real field site can offer. Use it to teach **how to measure behaviour**, not what real agoutis do: the animals are abstract, and their behaviour is the simulation's own.
 
 ## Before class (10 min)
-1. **Get the files:** download this repository's branch as a ZIP (GitHub → Code → Download ZIP) and unzip it, or use a hosted copy if one exists. Open `index.html` in Chrome or Edge. It needs an internet connection the first time, for the 3D library. *(Chromium-based browsers are the only ones tested so far.)*
+1. **Get the files:** download this repository's branch as a ZIP (GitHub → Code → Download ZIP) and unzip it, or use a hosted copy if one exists. Open `index.html` in Chrome, Edge, Firefox or Safari. It needs an internet connection the first time, for the 3D library. *(Tested in Chromium, Firefox and WebKit, the engine behind Safari, on desktop and phone-sized screens; not yet on a physical phone.)*
 2. **Pick a world:** open the **Field** tab and press **Copy class link** at the bottom. The link looks like `index.html?seed=1234&mode=brains#field`, and every student who opens it gets the **same world**. If you're sharing the ZIP, tell students to add `?seed=1234&mode=brains#field` to the end of the address instead. On a shared claude.ai page, add `#class-1234-brains` to the page's link.
 3. **Pick a lab** and print its handout (`docs/handouts/`). Each is one page with steps, a record table, questions, and instructor notes with answers:
 

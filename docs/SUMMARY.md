@@ -54,7 +54,7 @@ Vivarium went from a fun evolution sim to a working **ethology instrument** and 
 How-to: [`docs/experiments.md`](experiments.md).
 
 ## How to continue
-- **Teach with it:** the next step is **one real trial**. Hand a teacher or TA `docs/INSTRUCTOR-QUICKSTART.md` and collect the feedback it lists. Not yet tested on Safari, Firefox or a physical phone.
+- **Teach with it:** the next step is **one real trial**. Hand a teacher or TA `docs/INSTRUCTOR-QUICKSTART.md` and collect the feedback it lists. Tested in Chromium, Firefox and WebKit (Safari's engine), desktop and phone-sized; not yet on a physical phone.
 - **Research next:** what cue tells evolved foragers a habitat is rich (clamp several inputs at once); GUDs within one landscape (risky vs safe areas); more seeds for the follow-up tests, which use 2 seeds each.
 - **Before merging to `main`:** decide on the fixed-step clock (it changes live runs slightly, to match headless runs), and glance at the Arena (a match was played and checked, but only partly watched live).
 - Collaboration pattern that worked: one cloud and one local session on the same branch, with a file-ownership table in `LOOP_PLAN.md` and `[cloud]` / `[local]` entries in `LOOP_LOG.md`.
