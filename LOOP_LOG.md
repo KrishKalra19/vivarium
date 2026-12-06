@@ -516,3 +516,16 @@ Krish gave a free budget (12-05) for four items, in order: classroom QA, the MVT
 - **Fixed, phones:** after Open the gates or Skip, the match and results opened far down a blank page. The Arena's classes set `display` (flex, grid), which beats the `hidden` attribute, so the hidden lobby (3,300 px on a phone) and the empty replay box still took up space: the same trap as the Instinct-mode brain cards in cycle 19. One rule, `.arena [hidden]{display:none !important}`, and each new view now starts at its top (`showView` in `js/arena/lobby.js`).
 - **Fixed, phones (Firefox, WebKit):** the results page scrolled sideways by 40–60 px; the one-column recap grid used `1fr`, so its longest line set the width. Now `minmax(0,1fr)`.
 - Not changed, a matter of taste: on a phone the match overlays (kill feed, focus card, speed bar) cover much of the scene.
+### 2026-12-06 01:46 UTC — [local] Overnight Q3 and Q4 (from overnight_2026-10-20.md): measured, no default changed
+Both would change default runs, so these are answers for Krish to decide on, not changes.
+- **Q4, fast tanh: not worth it.** In the real page, in an all-Brains world (about 2,340 animals), swapping `Math.tanh` for a rational approximation (max error 1e-4), interleaved in 1 s blocks, gives **11.7 → 11.3 ms per step, about 4%**. A Node microbench of the forward pass alone shows 3.5 → 2.2 ms, but in the page most of the "herbivore brain" section (11 of 13.5 ms in `Vivarium.profile`) is sensing scans, not tanh. The approximation also changes the world: the same seed gives a different fingerprint and counts about 5% apart after 60 sim-s. **Recommendation: leave `Math.tanh`.** If Turbo needs speed, the scans are where the time goes.
+- **Q3, thin predator guild in Mixed: still true, and it's mostly the top predators.** Default settings, seeds 1–3, 900 sim-s, means over the second half (`tools/vivarium-run.js`):
+
+  | mode | predators, mean (range of seed means) | jaguars | harpies | ocelots | anacondas |
+  |---|---|---|---|---|---|
+  | Instinct | 245 (220–260) | 40–41 | 110 (at cap) | 65–100 | 4–15 |
+  | Mixed | 84 (67–99) | 4 | 6–46 | 11–77 | 7–12 |
+  | Brains | 94 (80–111) | 2–3 | 10–38 | 35–95 | 3–4 |
+
+  Prey totals are similar or higher outside Instinct (1,525–2,470 vs 1,544–1,777). **Jaguars sit at 1–4 animals in every Mixed and Brains run** (minimum 0–2), i.e. they are kept alive by the immigration floor rather than by hunting; in one Brains run jaguars were stuck at 0 for 40 s. Harpies fall from cap to 6–46. Ocelots carry the predator guild.
+  **For Krish:** a thinner guild is defensible (head-down prey plus costlier hunting), but "jaguars functionally extinct outside Instinct" is a stronger statement than "thinner", and it affects any predation result in Mixed/Brains. Options: (a) accept and document it; (b) tune `HUNT` per species (the 10× lunge cost may hit big, slow-breeding jaguars hardest); (c) look at why: lunge cost vs jaguar breeding rate. Not changed.
