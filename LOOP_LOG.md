@@ -21,7 +21,7 @@
   - a probe showing an input *can* drive behaviour isn't evidence animals *depend* on it;
   - over-claiming from 2 seeds;
   - float-order and frame-rate reproducibility.
-- **Still open:** a real classroom trial; Safari/Firefox/physical phones; the foraging cue; merging PR #1 (decide on the fixed-step clock).
+- **Still open:** a real classroom trial; physical phones and real Safari (Chromium, Firefox and WebKit pass, 12-06); merging PR #1 (decide on the fixed-step clock).
 - **Start here:** `docs/SUMMARY.md` → `docs/INSTRUCTOR-QUICKSTART.md` → `docs/mvt-findings.md`.
 - **Krish feedback** (write anything here or in chat; the next cycle reads it first):
   - 11-02: subspecies pace: no opinion, so keep the current settings.
@@ -529,3 +529,9 @@ Both would change default runs, so these are answers for Krish to decide on, not
 
   Prey totals are similar or higher outside Instinct (1,525–2,470 vs 1,544–1,777). **Jaguars sit at 1–4 animals in every Mixed and Brains run** (minimum 0–2), i.e. they are kept alive by the immigration floor rather than by hunting; in one Brains run jaguars were stuck at 0 for 40 s. Harpies fall from cap to 6–46. Ocelots carry the predator guild.
   **For Krish:** a thinner guild is defensible (head-down prey plus costlier hunting), but "jaguars functionally extinct outside Instinct" is a stronger statement than "thinner", and it affects any predation result in Mixed/Brains. Options: (a) accept and document it; (b) tune `HUNT` per species (the 10× lunge cost may hit big, slow-breeding jaguars hardest); (c) look at why: lunge cost vs jaguar breeding rate. Not changed.
+### 2026-12-06 03:33 UTC — [local] Cycle 51: which inputs carry the habitat signal (MVT cue)
+- **Design:** cycle 33's transplant in Brains mode, seeds 1000–1005. Two runs per seed (growth 0.6 and 1.6 after a shared 30-min history; switch fingerprints identical in all 6 pairs), so each animal alive at the switch is a matched pair: same network, two habitats. Every feeding animal's real inputs recorded every 2 s for 3 min; each animal's network scored "leave" on its own states; one input group at a time swapped between habitats within the animal. Second arm with cycle 43's `pullClamp` 0.5. 24 runs. New tools: `tools/habitat-inputs.js`, `tools/analyze_habitat_inputs.js`.
+- **Result:** the same animal is likelier to leave food in rich habitat (decision gap +0.11 to +0.13, 6/6 seeds, all species), and **food pull carries 62–97% of it** (6/6 seeds everywhere). Hiding food quality removes 48–49% of the decision gap in agoutis and howlers and 81–89% in capybaras and tapirs, **but the quit-GUD gap is unchanged** (agouti 0.076 → 0.077, howler 0.052 → 0.053) or down about a tenth (capybara 0.205 → 0.186, tapir 0.255 → 0.233).
+- **Meaning:** visible-food quality is the cue the networks use to decide (cycle 41 was right), and the GUD habitat effect is mostly landscape, not that decision (which is why cycle 43's gap survived). **Correction to cycle 40:** the share of quits made "on food" rises with habitat even when the decision gap is ~0, because most cells in a rich landscape count as food; the evolved-vs-unevolved difference stands, the habitat trend isn't evidence of choice alone.
+- Written up in `docs/mvt-findings.md` (new cycle 51 section; interpretation, limitations, next steps corrected); summary and README lines updated. Output: `experiments/out/mvt-cue-attribution-c51/`. Raw samples (160 MB) not committed.
+- Limits: "leave" is a snapshot of network outputs in feeding states, not an observed departure; one evolution length (30 min).

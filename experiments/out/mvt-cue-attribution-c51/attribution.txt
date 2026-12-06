@@ -1,0 +1,123 @@
+Habitat cue attribution: growth 0.6 (poor) vs 1.6 (rich), same animals, runs/habitat-inputs
+  seed 1000: switch fingerprints dd9751a6 / dd9751a6 (same history), mean foliage 0.3087 vs 0.5407
+  seed 1001: switch fingerprints 6af06456 / 6af06456 (same history), mean foliage 0.3258 vs 0.5683
+  seed 1002: switch fingerprints 6664545d / 6664545d (same history), mean foliage 0.3208 vs 0.5456
+  seed 1003: switch fingerprints 288f9593 / 288f9593 (same history), mean foliage 0.3133 vs 0.5563
+  seed 1004: switch fingerprints 129fee5a / 129fee5a (same history), mean foliage 0.3055 vs 0.5288
+  seed 1005: switch fingerprints 93625842 / 93625842 (same history), mean foliage 0.3174 vs 0.5621
+
+agouti: 6 seeds, 263/274/210/237/239/217 paired animals
+  leave on food, rich − poor: +0.107 (+0.054 to +0.160), 6/6 seeds positive
+  behaviour, rich − poor quit-GUD: +0.076 (+0.052 to +0.100), 6/6 seeds positive (≥ 20 quits in each habitat)
+  behaviour, rich − poor share of quits on food: +0.293 (+0.178 to +0.409), 6/6 seeds positive (≥ 20 quits in each habitat)
+  contribution of each input group (swap between habitats, same animal):
+    food pull       +0.080 (+0.046 to +0.115)      6/6 seeds positive   (75% of gap)
+    food here       -0.025 (-0.041 to -0.010)      0/6 seeds positive   (-24% of gap)
+    energy          +0.023 (-0.008 to +0.054)      5/6 seeds positive   (22% of gap)
+    food direction  +0.018 (-0.005 to +0.040)      4/6 seeds positive   (17% of gap)
+    memory          +0.010 (+0.003 to +0.016)      6/6 seeds positive   (9% of gap)
+    kin             +0.007 (-0.011 to +0.025)      4/6 seeds positive   (7% of gap)
+    age + can breed +0.007 (-0.003 to +0.016)      4/6 seeds positive   (6% of gap)
+    crowding        -0.004 (-0.020 to +0.013)      3/6 seeds positive   (-3% of gap)
+    sum of groups   +0.116
+  mean inputs while feeding, poor → rich (mean over seeds):
+    food ↺      -0.061 → -0.050
+    food ↑      0.052 → 0.032
+    food pull   0.197 → 0.387
+    food here   0.226 → 0.325
+    kin ↺       -0.031 → 0.006
+    kin ↑       -0.091 → -0.082
+    kin near    0.626 → 0.662
+    crowding    0.492 → 0.625
+    energy      0.643 → 0.920
+    age         0.872 → 0.871
+    can breed   0.063 → 0.015
+    memory 1    -0.690 → -0.661
+    memory 2    0.008 → 0.015
+
+howler: 6 seeds, 572/558/570/560/577/537 paired animals
+  leave on food, rich − poor: +0.125 (+0.102 to +0.147), 6/6 seeds positive
+  behaviour, rich − poor quit-GUD: +0.052 (+0.030 to +0.073), 6/6 seeds positive (≥ 20 quits in each habitat)
+  behaviour, rich − poor share of quits on food: +0.170 (+0.080 to +0.260), 6/6 seeds positive (≥ 20 quits in each habitat)
+  contribution of each input group (swap between habitats, same animal):
+    food pull       +0.077 (+0.064 to +0.091)      6/6 seeds positive   (62% of gap)
+    kin             +0.024 (+0.013 to +0.034)      6/6 seeds positive   (19% of gap)
+    energy          +0.017 (-0.016 to +0.050)      4/6 seeds positive   (14% of gap)
+    food direction  +0.016 (+0.009 to +0.022)      6/6 seeds positive   (13% of gap)
+    memory          +0.015 (+0.011 to +0.018)      6/6 seeds positive   (12% of gap)
+    food here       -0.011 (-0.023 to +0.002)      1/6 seeds positive   (-9% of gap)
+    crowding        +0.008 (+0.000 to +0.016)      5/6 seeds positive   (7% of gap)
+    age + can breed +0.005 (+0.002 to +0.008)      6/6 seeds positive   (4% of gap)
+    sum of groups   +0.151
+  mean inputs while feeding, poor → rich (mean over seeds):
+    food ↺      0.014 → 0.013
+    food ↑      0.078 → 0.046
+    food pull   0.227 → 0.433
+    food here   0.230 → 0.327
+    kin ↺       0.077 → 0.059
+    kin ↑       0.082 → 0.069
+    kin near    0.703 → 0.733
+    crowding    0.469 → 0.555
+    energy      0.637 → 0.898
+    age         0.799 → 0.797
+    can breed   0.111 → 0.019
+    memory 1    -0.564 → -0.552
+    memory 2    -0.017 → -0.022
+
+capybara: 6 seeds, 780/781/767/762/758/749 paired animals
+  leave on food, rich − poor: +0.119 (+0.094 to +0.144), 6/6 seeds positive
+  behaviour, rich − poor quit-GUD: +0.205 (+0.152 to +0.257), 6/6 seeds positive (≥ 20 quits in each habitat)
+  behaviour, rich − poor share of quits on food: +0.236 (+0.121 to +0.350), 6/6 seeds positive (≥ 20 quits in each habitat)
+  contribution of each input group (swap between habitats, same animal):
+    food pull       +0.105 (+0.086 to +0.123)      6/6 seeds positive   (88% of gap)
+    food direction  +0.014 (+0.010 to +0.019)      6/6 seeds positive   (12% of gap)
+    kin             +0.013 (+0.008 to +0.019)      6/6 seeds positive   (11% of gap)
+    memory          +0.006 (-0.001 to +0.013)      6/6 seeds positive   (5% of gap)
+    food here       -0.006 (-0.009 to -0.002)      0/6 seeds positive   (-5% of gap)
+    age + can breed +0.005 (-0.003 to +0.012)      4/6 seeds positive   (4% of gap)
+    crowding        +0.002 (+0.001 to +0.003)      6/6 seeds positive   (2% of gap)
+    energy          +0.001 (-0.006 to +0.009)      3/6 seeds positive   (1% of gap)
+    sum of groups   +0.140
+  mean inputs while feeding, poor → rich (mean over seeds):
+    food ↺      -0.037 → -0.039
+    food ↑      0.202 → 0.195
+    food pull   0.466 → 0.805
+    food here   0.309 → 0.458
+    kin ↺       -0.029 → -0.027
+    kin ↑       0.083 → 0.068
+    kin near    0.723 → 0.732
+    crowding    0.415 → 0.414
+    energy      0.550 → 0.845
+    age         0.780 → 0.782
+    can breed   0.227 → 0.253
+    memory 1    -0.521 → -0.499
+    memory 2    0.023 → 0.034
+
+tapir: 6 seeds, 199/173/189/208/177/189 paired animals
+  leave on food, rich − poor: +0.110 (+0.077 to +0.143), 6/6 seeds positive
+  behaviour, rich − poor quit-GUD: +0.255 (+0.180 to +0.330), 6/6 seeds positive (≥ 20 quits in each habitat)
+  behaviour, rich − poor share of quits on food: +0.302 (+0.254 to +0.350), 6/6 seeds positive (≥ 20 quits in each habitat)
+  contribution of each input group (swap between habitats, same animal):
+    food pull       +0.107 (+0.073 to +0.141)      6/6 seeds positive   (97% of gap)
+    crowding        +0.011 (+0.003 to +0.020)      6/6 seeds positive   (10% of gap)
+    memory          +0.006 (-0.012 to +0.025)      4/6 seeds positive   (6% of gap)
+    food direction  +0.003 (-0.003 to +0.008)      4/6 seeds positive   (2% of gap)
+    food here       -0.002 (-0.012 to +0.007)      3/6 seeds positive   (-2% of gap)
+    kin             -0.002 (-0.018 to +0.013)      3/6 seeds positive   (-2% of gap)
+    age + can breed +0.000 (-0.007 to +0.008)      2/6 seeds positive   (0% of gap)
+    energy          +0.000 (-0.020 to +0.021)      4/6 seeds positive   (0% of gap)
+    sum of groups   +0.123
+  mean inputs while feeding, poor → rich (mean over seeds):
+    food ↺      0.024 → 0.022
+    food ↑      0.395 → 0.419
+    food pull   0.509 → 0.875
+    food here   0.315 → 0.449
+    kin ↺       0.000 → 0.006
+    kin ↑       -0.020 → -0.022
+    kin near    0.400 → 0.528
+    crowding    0.318 → 0.574
+    energy      0.430 → 0.796
+    age         0.727 → 0.730
+    can breed   0.245 → 0.049
+    memory 1    -0.583 → -0.560
+    memory 2    -0.046 → -0.058

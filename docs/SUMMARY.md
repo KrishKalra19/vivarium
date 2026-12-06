@@ -12,7 +12,7 @@ Vivarium went from a fun evolution sim to a working **ethology instrument** and 
 ## Research results
 | question | answer | write-up |
 |---|---|---|
-| **Do evolved foragers follow the marginal value theorem?** | **Yes, qualitatively.** They leave more food behind in richer habitats, in every species. Paired over 6 seeds: agouti +0.042 (+0.025 to +0.060), howler +0.044 (+0.023 to +0.064), capybara +0.168 (+0.143 to +0.193). The response is **plastic** (a transplant test), **partly mechanical, partly evolved** (an unevolved policy already shows a noisy version in agoutis and capybaras; evolution made it consistent, and in howlers created it), and an **active departure** from food that's still there. There's no extra caution under predation risk, whether compared between worlds, within one landscape, or right after an animal sensed a threat. Which cue tells them a habitat is rich is unresolved: visible-food quality *can* drive leaving but isn't necessary. | [`docs/mvt-findings.md`](mvt-findings.md) · figure [`figures/mvt-gud.svg`](figures/mvt-gud.svg) |
+| **Do evolved foragers follow the marginal value theorem?** | **Yes, qualitatively.** They leave more food behind in richer habitats, in every species. Paired over 6 seeds: agouti +0.042 (+0.025 to +0.060), howler +0.044 (+0.023 to +0.064), capybara +0.168 (+0.143 to +0.193). The response is **plastic** (a transplant test), **partly mechanical, partly evolved** (an unevolved policy already shows a noisy version in agoutis and capybaras; evolution made it consistent, and in howlers created it), and an **active departure** from food that's still there. There's no extra caution under predation risk, whether compared between worlds, within one landscape, or right after an animal sensed a threat. The cue for the decision is visible-food quality (62–97% of the same animals' rich−poor difference in leaving), but most of the GUD difference is the landscape, not that decision: hiding food quality removes most of the decision difference and barely changes GUDs (cycle 51). | [`docs/mvt-findings.md`](mvt-findings.md) · figure [`figures/mvt-gud.svg`](figures/mvt-gud.svg) |
 | **Does an evolved many-eyes effect appear** (less vigilance in bigger groups)? | **No, robustly.** Seven pilots plus evolvability and selection tests. These networks never evolve proactive scanning: vigilance evolves *down*, because a head-up second costs food. | [`docs/many-eyes-findings.md`](many-eyes-findings.md) |
 | Does a hybrid penalty make mate choice pickier (reinforcement)? | No: hybrids are too rare for the penalty to matter. | `experiments/out/reinforcement-pilot/` |
 | Why do harpy eagles decline under trait costs? | A bottom-up cascade: their prey becomes less productive. | `LOOP_LOG.md`, cycle 22 |
@@ -41,7 +41,7 @@ Vivarium went from a fun evolution sim to a working **ethology instrument** and 
 | Group size confounded with food | Made vigilance look like it fell with group size, even without predators |
 | Immortal-time bias | Made a little vigilance look optimal (case study B) |
 | Head up on bare ground counted as vigilance | Confounded per-animal selection estimates |
-| A probe shows an input *works*, not that animals *depend* on it | MVT cue (cycles 41 → 43) |
+| A probe shows an input *works*, not that animals *depend* on it | MVT cue (cycles 41 → 43 → 51) |
 | A float-order change and frame-rate steps | Broke reproducibility. Both caught by fingerprint checks: one in the headless runs, one by the local session in live browser runs |
 
 ## Tools added (all switches off by default; default runs bit-identical, fingerprint `7ab26d53`)
@@ -55,6 +55,6 @@ How-to: [`docs/experiments.md`](experiments.md).
 
 ## How to continue
 - **Teach with it:** the next step is **one real trial**. Hand a teacher or TA `docs/INSTRUCTOR-QUICKSTART.md` and collect the feedback it lists. Tested in Chromium, Firefox and WebKit (Safari's engine), desktop and phone-sized; not yet on a physical phone.
-- **Research next:** what cue tells evolved foragers a habitat is rich (clamp several inputs at once); GUDs within one landscape (risky vs safe areas); more seeds for the follow-up tests, which use 2 seeds each.
+- **Research next:** a GUD measure the landscape can't inflate (food left relative to the surrounding cells, or uniform patches), so the decision part of the habitat effect can be measured in behaviour; quantitative MVT (intake rate at leaving vs the habitat average); more seeds for the follow-up tests that use 2.
 - **Before merging to `main`:** decide on the fixed-step clock (it changes live runs slightly, to match headless runs), and glance at the Arena (a match was played and checked, but only partly watched live).
 - Collaboration pattern that worked: one cloud and one local session on the same branch, with a file-ownership table in `LOOP_PLAN.md` and `[cloud]` / `[local]` entries in `LOOP_LOG.md`.

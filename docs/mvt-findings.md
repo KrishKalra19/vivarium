@@ -1,6 +1,6 @@
 # Do evolved foragers obey the marginal value theorem?
 
-*Pilot, transplant, predation-risk, network probes, null model and how-bouts-end tests, cycles 32–43 (Nov 2026). About 12 minutes to read.*
+*Pilot, transplant, predation-risk, network probes, null model and how-bouts-end tests, cycles 32–51 (Nov–Dec 2026). About 15 minutes to read.*
 
 ## Question
 
@@ -203,13 +203,46 @@ Cycle 33's transplant design, with food sensing cut to 30% of normal range at th
 
 **The gap survives.** Visible-food quality is *not necessary* for the habitat effect. The cycle 41 probe showed that the food-pull input *can* drive leaving, but in behaviour the habitat signal reaches the networks by other routes as well. Candidates include how fast food underfoot runs down, and the steering dynamics. A static, single-input probe can't separate these, so the cue remains open. This is a useful cautionary result: a probe can find an input that works without showing that the animals depend on it.
 
+### Which inputs carry the habitat signal? Same animals, two habitats (cycle 51)
+Cycles 41 and 43 disagreed: a static probe said visible-food quality drives leaving, and hiding it didn't remove the habitat effect. Both used a few inputs at a time, set by hand. This test uses the animals' **real** inputs instead.
+
+**Design** (`tools/habitat-inputs.js`, `tools/analyze_habitat_inputs.js`):
+- Cycle 33's transplant in Brains mode: evolve at growth 1.0 for 30 min, then switch to 0.6 or 1.6, rescale the standing food, stop mutation. Seeds 1000–1005.
+- Two runs with the same seed share their whole history up to the switch (identical fingerprints at the switch in all 6 pairs), so every animal alive then exists in both habitats **with the same network**: a matched pair.
+- From 1 to 4 min after the switch, every 2 s, the inputs of every feeding animal (head down on food ≥ 0.15) were recorded: 23,000–43,000 states per run, 170–780 paired animals per species and seed. The patch log ran over the same window.
+- For each animal, its own network is run on its own recorded states and scored **leave** (cycle 41's definition: throttle above running level, or head up). The **decision gap** is leave in rich minus poor, averaged over animals.
+- **Attribution:** swap one group of inputs between habitats within the same animal (rich states take that group's values from the animal's own poor states, and the reverse). A group's contribution is how much of the gap the swap removes, averaged over both directions.
+- A second arm repeats everything with cycle 43's clamp (`pullClamp` 0.5 from the switch: visible food registers at a fixed strength, so its quality is hidden but whether any food is visible isn't).
+
+**Results** (mean over 6 seeds, 95% interval across seeds):
+
+| | decision gap, full vision | of which food pull | decision gap, quality hidden | quit-GUD gap, full → hidden | gap in share of quits on food, full → hidden |
+|---|---|---|---|---|---|
+| agouti | +0.107 (+0.054 to +0.160) | 75%, 6/6 seeds | +0.056 (−48%) | +0.076 → +0.077 | +0.29 → +0.34 |
+| howler | +0.125 (+0.102 to +0.147) | 62%, 6/6 | +0.064 (−49%) | +0.052 → +0.053 | +0.17 → +0.18 |
+| capybara | +0.119 (+0.094 to +0.144) | 88%, 6/6 | +0.023 (−81%) | +0.205 → +0.186 | +0.24 → +0.20 |
+| tapir | +0.110 (+0.077 to +0.143) | 97%, 6/6 | +0.012 (−89%, interval spans 0) | +0.255 → +0.233 | +0.30 → +0.21 |
+
+- **The same animal is more likely to leave food in the rich habitat**, in every species and seed (decision gap 6/6 everywhere).
+- **Visible-food quality is the main carrier of that decision.** Food pull explains 62–97% of the gap, with tight intervals in every species. The other groups each explain little: kin and food direction 10–20% in howlers and capybaras, memory 5–12%, energy up to ~20% in agoutis but inconsistent across seeds; food underfoot works slightly *against* leaving in rich habitat. So cycle 41's probe pointed at the right input.
+- **Hiding food quality removes most of the decision gap** for capybaras and tapirs and half of it for agoutis and howlers. What's left in those two comes from kin, energy, food direction and memory together, not from one other input.
+- **But the behaviour barely notices.** The quit-GUD gap is unchanged in agoutis and howlers and drops by only about a tenth in capybaras and tapirs, even where the decision gap has almost gone (tapir: +0.110 → +0.012 in decisions; +0.255 → +0.233 in GUD). This is why cycle 43 saw the GUD gap survive.
+
+**What this means:**
+- **The GUD difference between habitats is mostly not produced by the habitat difference in the leave decision.** In a richer landscape, the cell an animal last ate from holds more food whatever made it stop: the landscape-mechanics route that cycle 36's null pointed at, now shown with the evolved animals themselves.
+- **The share of quits made "on food" is confounded the same way.** In a rich landscape most cells are above the 0.15 grazeable edge, so an animal that walks off one cell usually stands on food. That share rose by 0.20–0.34 even with the decision gap near zero (tapirs, capybaras). Cycle 40's comparison *between* evolved and unevolved brains in the same habitat still stands, but the rise of that share *with* habitat isn't evidence of an active choice on its own.
+- So both earlier results were right, about different things. Cycle 41: visible-food quality is what the networks use to decide. Cycle 43: the habitat effect on GUDs doesn't need it, because most of that effect isn't the decision.
+- Caveat: "leave" is a snapshot of the network's outputs in a feeding state, not a departure that happened. A small change in a per-moment probability can add up over a bout, and memory outputs integrate over time. The behavioural comparison (GUD and on-food share under the clamp) is the stronger evidence.
+
+Output: `experiments/out/mvt-cue-attribution-c51/` (both attribution tables, and per-run settings, switch fingerprints and patch summaries). The 160 MB of raw input samples aren't committed; rerun the tools to regenerate them (deterministic, 24 runs of about 25 min each, 4 at a time).
+
 ## Interpretation
 
 - **Evolved foragers' giving-up densities rise with habitat quality**, qualitatively as the marginal value theorem predicts (cycle 32, 8/8 series).
 - **The response is plastic** (cycle 33): animals evolved in one habitat shift within minutes of a switch.
 - **Partly mechanical, partly evolved** (cycles 36, 50): an unevolved, identical policy shows the habitat effect in some worlds but not others (agoutis: 2 of 6 seeds; capybaras: strongly in 2). Evolved brains show it in every seed. Evolution made the effect reliable, turned it into active departures from food, and in howlers created it outright.
-- **It's an active departure, carried by movement** (cycle 40): evolved brains quit while food remains far more often than an unevolved policy, more so in richer habitats, at speed.
-- **What tells them the habitat is rich is unresolved.** In a static probe, visible-food quality drives leaving (cycle 41), but hiding it doesn't remove the habitat effect (cycle 43), so it isn't necessary. Other inputs, or their dynamics over time, carry the signal too. Hunger doesn't matter; crowding matters a little. The safe summary: evolved foragers leave food behind in rich habitats by moving on sooner, and they use more than one cue to do it. (Iwasa et al. 1981 discuss how information limits shape real foragers' rules.)
+- **It's an active departure, carried by movement** (cycle 40): evolved brains quit while food remains far more often than an unevolved policy, at speed. *Correction (cycle 51):* that share also rises with habitat when the decision gap is near zero, because in rich landscapes most cells count as "food". The between-policy difference stands; the rise with habitat isn't evidence of a choice on its own.
+- **The cue is visible-food quality, but it isn't what makes GUDs differ** (cycle 51). With the same animals in both habitats, it carries 62–97% of the habitat difference in their decision to leave food. Hiding it removes most of that decision difference, yet the GUD difference stays: most of the habitat effect on GUDs is the landscape (a richer patch holds more food when an animal stops, for whatever reason), not the decision. Cycle 41 and cycle 43 were both right, about different things. (Iwasa et al. 1981 discuss how information limits shape real foragers' rules.)
 - That distinction matters. MVT describes what an optimal forager does; it doesn't say how. Real animals also use rules of thumb (e.g. quit after a fixed time, or after a run of unsuccessful bites; Iwasa et al. 1981), and a density rule can produce MVT-like patterns without any estimate of the habitat average.
 - **No Brown effect**, between worlds (cycle 34), within one (cycle 48), or after a threat was sensed (cycle 49): GUDs don't track predation risk, consistent with the brains' purely reactive treatment of threats (`docs/many-eyes-findings.md`, cycle 27 probe).
 
@@ -217,14 +250,14 @@ Cycle 33's transplant design, with food sensing cut to 30% of normal range at th
 
 - **Replication:** the core habitat effect has 6 seeds with 95% intervals (cycle 44). The follow-up tests (transplant, risk, null, blinding, clamp) are 2 seeds each.
 - **Qualitative only.** MVT makes a quantitative prediction (leave when marginal intake = long-run average intake), and this pilot doesn't test it. Doing so needs each bout's marginal intake rate at leaving, compared with the habitat average including travel.
-- **Cue unresolved.** Static single-input probes (cycles 35, 37, 41) find an input that *can* drive leaving (visible-food quality), but clamping it (cycle 43) shows it isn't necessary. The networks' memory outputs and the time course of food underfoot are untested.
+- **Cue: resolved for the decision, not for the GUD** (cycle 51). The decision measure is a snapshot of network outputs in feeding states, not observed departures. Separating "GUD from the decision" and "GUD from the landscape" behaviourally would need a control world where the decision can't respond at all (e.g. clamp food pull, kin and energy together) with the same landscape.
 - **The Instinct lineage isn't a like-for-like control** for quit-GUDs (its bouts end by a different route); the unevolved seed-brain null (cycle 36) is the better baseline.
 - **Predators off.** With predators, bouts mostly end by fleeing (cycle 32 first look), so this is foraging in a predator-free world. GUDs under predation risk are their own classic topic (Brown 1988: GUDs rise with risk).
 - The "patch" is a 20-px cell in a continuous landscape, not a discrete patch with travel between patches, so the travel-time prediction can't be tested yet.
 
 ## Next steps
 
-0. ~~How bouts end~~ (cycle 40): evolved brains actively leave food. ~~Cue~~ (cycles 41–43): visible-food quality can drive leaving but isn't necessary. If reopened, clamp several inputs at once (food here, pull, crowding), or record each bout's input trace before quitting.
+0. ~~How bouts end~~ (cycle 40): evolved brains actively leave food. ~~Cue~~ (cycles 41–43, 51): visible-food quality drives the decision; the GUD gap is mostly landscape. Next, if reopened: a GUD measure that the landscape can't inflate, e.g. the food left relative to the cells around it at the moment of quitting, or a world with uniform patches.
 
 1. ~~More seeds~~: done (cycle 44, 6 seeds, all intervals exclude 0).
 2. ~~Transplant test~~: done (cycle 33): plastic. Next: probe which inputs drive the quit decision.
