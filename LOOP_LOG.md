@@ -510,3 +510,9 @@ Krish gave a free budget (12-05) for four items, in order: classroom QA, the MVT
 - Docs: the quick-start, summary and teaching guide now say which engines were tested.
 - **Not tested:** a physical phone (the on-screen keyboard over the map), real Safari on a Mac or iPhone (WebKit on Windows is close but not identical), and school-managed browsers.
 - Noticed, not changed: capybaras sit at their population cap (750) in seed 1234, so mark–recapture shows births = deaths and N1 = N2. That's a real "closed-looking" population, which fits the lesson.
+### 2026-12-06 01:24 UTC — [local] Arena: phone layout fixes, three-engine play-through
+- **Balance check** (`tools/arena-sim.js report`, 400 matches): win index 0.59 (harpy) to 1.36 (agouti), median match 252 s. No species dominates, so balance was left alone; harpies are the weakest.
+- **Play-through** in Chromium, Firefox and WebKit, desktop and phone size: lobby, Open the gates, 2× speed, watch, Skip to the result, Play of the Game replay, back to Vivarium. No page errors in any of the 6 runs. (Frame rates in headless software rendering, 4–18 fps, say nothing about real devices.)
+- **Fixed, phones:** after Open the gates or Skip, the match and results opened far down a blank page. The Arena's classes set `display` (flex, grid), which beats the `hidden` attribute, so the hidden lobby (3,300 px on a phone) and the empty replay box still took up space: the same trap as the Instinct-mode brain cards in cycle 19. One rule, `.arena [hidden]{display:none !important}`, and each new view now starts at its top (`showView` in `js/arena/lobby.js`).
+- **Fixed, phones (Firefox, WebKit):** the results page scrolled sideways by 40–60 px; the one-column recap grid used `1fr`, so its longest line set the width. Now `minmax(0,1fr)`.
+- Not changed, a matter of taste: on a phone the match overlays (kill feed, focus card, speed bar) cover much of the scene.
